@@ -38,12 +38,12 @@ flowchart LR
 
 | Métrica | Valor |
 |---|---|
-| Incidentes resolvidos | 8 (SEV1: 2, SEV2: 4, SEV3: 2) |
+| Incidentes resolvidos | 9 (SEV1: 2, SEV2: 5, SEV3: 2) |
 | MTTA médio | 0 min 11 s |
-| MTTR médio | 171 min 28 s |
-| Cenários diferentes enfrentados | 8 |
-| Média das avaliações | 96% |
-| Postmortems finalizados | 8 |
+| MTTR médio | 161 min 51 s |
+| Cenários diferentes enfrentados | 9 |
+| Média das avaliações | 91% |
+| Postmortems finalizados | 9 |
 
 ## Como trabalho
 
@@ -55,6 +55,7 @@ flowchart LR
 ## Postmortems
 
 - [2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7](postmortems/2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7.md): /var/log/relatorios cheio no app-legado
+- [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
 - [2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8](postmortems/2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8.md): Mais de 20% das respostas do relatorios com 5xx
 - [2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4](postmortems/2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4.md): Postgres do serviço de notificações fora do ar
 - [2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3](postmortems/2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
