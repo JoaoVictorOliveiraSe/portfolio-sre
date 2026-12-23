@@ -4,6 +4,7 @@ Postmortems e registros de mudança do plantão simulado do Rota (gerado automat
 
 ## Postmortems
 
+- [2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3](postmortems/2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
 - [2026-12-21-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-2](postmortems/2026-12-21-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-2.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
 - [2026-12-21-nenhum-worker-de-notificacoes-rodando-inc-1](postmortems/2026-12-21-nenhum-worker-de-notificacoes-rodando-inc-1.md): Nenhum worker de notificações rodando
 
