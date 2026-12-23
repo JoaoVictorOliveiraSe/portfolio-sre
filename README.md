@@ -7,6 +7,7 @@ Postmortems e registros de mudança do plantão simulado do Rota (gerado automat
 - [2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4](postmortems/2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4.md): Postgres do serviço de notificações fora do ar
 - [2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3](postmortems/2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
 - [2026-12-22-latencia-alta-na-borda-inc-5](postmortems/2026-12-22-latencia-alta-na-borda-inc-5.md): Latência alta na borda
+- [2026-12-22-fila-de-notificacoes-acumulando-inc-6](postmortems/2026-12-22-fila-de-notificacoes-acumulando-inc-6.md): Fila de notificações acumulando
 - [2026-12-21-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-2](postmortems/2026-12-21-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-2.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
 - [2026-12-21-nenhum-worker-de-notificacoes-rodando-inc-1](postmortems/2026-12-21-nenhum-worker-de-notificacoes-rodando-inc-1.md): Nenhum worker de notificações rodando
 
