@@ -1,9 +1,60 @@
 # Portfólio SRE
 
-Postmortems e registros de mudança do plantão simulado do Rota (gerado automaticamente).
+Postmortems, registros de mudança e números de um plantão simulado de SRE: um lab em Docker onde falhas são injetadas ao acaso e a resposta segue o rito de uma escala real. Gerado automaticamente pelo Rota.
+
+## O lab
+
+```mermaid
+flowchart LR
+    trafego([gerador de tráfego]) --> borda[gateway Caddy]
+    borda --> api[notificacoes-api]
+    api --> fila[(Redis: fila)]
+    fila --> worker[notificacoes-worker]
+    api --> banco[(Postgres)]
+    worker --> banco
+    trafego -->|HTTPS, CA interna| nginx
+    subgraph legado["app-legado (Debian, supervisord)"]
+        nginx --> relatorios
+    end
+    relatorios -->|só leitura| banco
+    bastion -->|ssh + sudo auditado| legado
+    subgraph obs["observabilidade"]
+        prometheus --> alertmanager
+        blackbox[blackbox-exporter] --> nginx
+        loki
+        grafana
+    end
+    prometheus -.-> api
+    prometheus -.-> legado
+    alertmanager --> plantao[Rota: plantão e incidentes]
+```
+
+## SLOs
+
+- **Disponibilidade:** 99,5% das requisições sem 5xx em 30 dias, medido na borda (orçamento de erro de 0,5%; alertas de queima rápida a 14,4× e lenta a 6×).
+- **Resposta a incidentes:** MTTA até 5 min; MTTR até 30 min (SEV1 e SEV2) e 60 min (SEV3).
+
+## Números (todo o período)
+
+| Métrica | Valor |
+|---|---|
+| Incidentes resolvidos | 7 (SEV1: 2, SEV2: 3, SEV3: 2) |
+| MTTA médio | 0 min 09 s |
+| MTTR médio | 195 min 30 s |
+| Cenários diferentes enfrentados | 7 |
+| Média das avaliações | 95% |
+| Postmortems finalizados | 7 |
+
+## Como trabalho
+
+- **Game days:** escolho um cenário (API com erro, banco fora, disco cheio, DNS quebrado, certificado vencido...) e treino a resposta com hora marcada.
+- **Plantão com injeção aleatória:** num turno de 1 a 4 horas, uma falha é sorteada e injetada sem aviso; o alerta abre o incidente e o relógio do MTTA começa.
+- **Postmortem sem culpados:** linha do tempo com cada ação (inclusive os comandos sudo no servidor), causa raiz, o que funcionou e ações com dono e prazo; a avaliação automática confere detecção, MTTA, MTTR e se a mitigação atacou a causa.
+- **Gestão de mudanças:** toda mudança de configuração tem motivo, risco, plano de reversão e diff, e pode ser revertida.
 
 ## Postmortems
 
+- [2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7](postmortems/2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7.md): /var/log/relatorios cheio no app-legado
 - [2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4](postmortems/2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4.md): Postgres do serviço de notificações fora do ar
 - [2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3](postmortems/2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
 - [2026-12-22-latencia-alta-na-borda-inc-5](postmortems/2026-12-22-latencia-alta-na-borda-inc-5.md): Latência alta na borda
@@ -13,6 +64,8 @@ Postmortems e registros de mudança do plantão simulado do Rota (gerado automat
 
 ## Mudanças
 
+- [2026-12-23-6](mudancas/2026-12-23-6.md): Mudança #6: alertmanager (aplicar)
+- [2026-12-23-5](mudancas/2026-12-23-5.md): Mudança #5: prometheus (aplicar)
 - [2026-12-21-4](mudancas/2026-12-21-4.md): Mudança #4: gateway (reverter)
 - [2026-12-21-3](mudancas/2026-12-21-3.md): Mudança #3: gateway (deploy)
 - [2026-12-21-2](mudancas/2026-12-21-2.md): Mudança #2: gateway (aplicar)
