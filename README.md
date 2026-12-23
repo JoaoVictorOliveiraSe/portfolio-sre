@@ -39,12 +39,12 @@ flowchart LR
 
 | Métrica | Valor |
 |---|---|
-| Incidentes resolvidos | 14 (SEV1: 3, SEV2: 9, SEV3: 2) |
+| Incidentes resolvidos | 15 (SEV1: 3, SEV2: 10, SEV3: 2) |
 | MTTA médio | 0 min 12 s |
-| MTTR médio | 105 min 09 s |
-| Cenários diferentes enfrentados | 12 |
+| MTTR médio | 99 min 00 s |
+| Cenários diferentes enfrentados | 13 |
 | Média das avaliações | 94% |
-| Postmortems finalizados | 13 |
+| Postmortems finalizados | 14 |
 
 ## Como trabalho
 
@@ -61,6 +61,7 @@ flowchart LR
 - [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-10](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-10.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
 - [2026-12-23-oom-killer-matou-processo-no-app-legado-inc-14](postmortems/2026-12-23-oom-killer-matou-processo-no-app-legado-inc-14.md): OOM killer matou processo no app-legado
 - [2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8](postmortems/2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8.md): Mais de 20% das respostas do relatorios com 5xx
+- [2026-12-23-inodes-esgotados-em-var-cache-relatorios-no-app-legado-inc-15](postmortems/2026-12-23-inodes-esgotados-em-var-cache-relatorios-no-app-legado-inc-15.md): Inodes esgotados em /var/cache/relatorios no app-legado
 - [2026-12-23-certificado-tls-do-app-legado-vencido-inc-13](postmortems/2026-12-23-certificado-tls-do-app-legado-vencido-inc-13.md): Certificado TLS do app-legado vencido
 - [2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4](postmortems/2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4.md): Postgres do serviço de notificações fora do ar
 - [2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3](postmortems/2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
