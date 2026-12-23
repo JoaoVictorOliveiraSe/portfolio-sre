@@ -39,12 +39,12 @@ flowchart LR
 
 | Métrica | Valor |
 |---|---|
-| Incidentes resolvidos | 16 (SEV1: 3, SEV2: 11, SEV3: 2) |
+| Incidentes resolvidos | 17 (SEV1: 3, SEV2: 12, SEV3: 2) |
 | MTTA médio | 0 min 13 s |
-| MTTR médio | 93 min 06 s |
-| Cenários diferentes enfrentados | 14 |
-| Média das avaliações | 94% |
-| Postmortems finalizados | 15 |
+| MTTR médio | 87 min 44 s |
+| Cenários diferentes enfrentados | 15 |
+| Média das avaliações | 95% |
+| Postmortems finalizados | 16 |
 
 ## Como trabalho
 
@@ -64,6 +64,7 @@ flowchart LR
 - [2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8](postmortems/2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8.md): Mais de 20% das respostas do relatorios com 5xx
 - [2026-12-23-inodes-esgotados-em-var-cache-relatorios-no-app-legado-inc-15](postmortems/2026-12-23-inodes-esgotados-em-var-cache-relatorios-no-app-legado-inc-15.md): Inodes esgotados em /var/cache/relatorios no app-legado
 - [2026-12-23-certificado-tls-do-app-legado-vencido-inc-13](postmortems/2026-12-23-certificado-tls-do-app-legado-vencido-inc-13.md): Certificado TLS do app-legado vencido
+- [2026-12-23-app-legado-perto-do-limite-de-pids-inc-17](postmortems/2026-12-23-app-legado-perto-do-limite-de-pids-inc-17.md): app-legado perto do limite de PIDs
 - [2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4](postmortems/2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4.md): Postgres do serviço de notificações fora do ar
 - [2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3](postmortems/2026-12-22-orcamento-de-erro-do-slo-queimando-rapido-5xx-na-borda-inc-3.md): Orçamento de erro do SLO queimando rápido (5xx na borda)
 - [2026-12-22-latencia-alta-na-borda-inc-5](postmortems/2026-12-22-latencia-alta-na-borda-inc-5.md): Latência alta na borda
