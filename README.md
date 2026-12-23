@@ -39,12 +39,12 @@ flowchart LR
 
 | Métrica | Valor |
 |---|---|
-| Incidentes resolvidos | 17 (SEV1: 3, SEV2: 12, SEV3: 2) |
+| Incidentes resolvidos | 18 (SEV1: 3, SEV2: 13, SEV3: 2) |
 | MTTA médio | 0 min 13 s |
-| MTTR médio | 87 min 44 s |
-| Cenários diferentes enfrentados | 15 |
+| MTTR médio | 83 min 03 s |
+| Cenários diferentes enfrentados | 16 |
 | Média das avaliações | 95% |
-| Postmortems finalizados | 16 |
+| Postmortems finalizados | 17 |
 
 ## Como trabalho
 
@@ -60,6 +60,7 @@ flowchart LR
 - [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
 - [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-16](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-16.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
 - [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-10](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-10.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
+- [2026-12-23-relatorios-lento-p95-acima-de-1-s-ou-probe-acima-de-1-5-s-inc-18](postmortems/2026-12-23-relatorios-lento-p95-acima-de-1-s-ou-probe-acima-de-1-5-s-inc-18.md): relatorios lento (p95 acima de 1 s ou probe acima de 1,5 s)
 - [2026-12-23-oom-killer-matou-processo-no-app-legado-inc-14](postmortems/2026-12-23-oom-killer-matou-processo-no-app-legado-inc-14.md): OOM killer matou processo no app-legado
 - [2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8](postmortems/2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8.md): Mais de 20% das respostas do relatorios com 5xx
 - [2026-12-23-inodes-esgotados-em-var-cache-relatorios-no-app-legado-inc-15](postmortems/2026-12-23-inodes-esgotados-em-var-cache-relatorios-no-app-legado-inc-15.md): Inodes esgotados em /var/cache/relatorios no app-legado
