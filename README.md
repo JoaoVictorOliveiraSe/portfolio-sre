@@ -32,18 +32,19 @@ flowchart LR
 ## SLOs
 
 - **Disponibilidade:** 99,5% das requisições sem 5xx em 30 dias, medido na borda (orçamento de erro de 0,5%; alertas de queima rápida a 14,4× e lenta a 6×).
+- **Latência do relatorios:** p95 até 1 s, medido no servidor (histograma) e no cliente (probe HTTPS do blackbox, média de 3 min até 1,5 s).
 - **Resposta a incidentes:** MTTA até 5 min; MTTR até 30 min (SEV1 e SEV2) e 60 min (SEV3).
 
 ## Números (todo o período)
 
 | Métrica | Valor |
 |---|---|
-| Incidentes resolvidos | 13 (SEV1: 3, SEV2: 8, SEV3: 2) |
+| Incidentes resolvidos | 14 (SEV1: 3, SEV2: 9, SEV3: 2) |
 | MTTA médio | 0 min 12 s |
-| MTTR médio | 112 min 27 s |
-| Cenários diferentes enfrentados | 11 |
-| Média das avaliações | 93% |
-| Postmortems finalizados | 12 |
+| MTTR médio | 105 min 09 s |
+| Cenários diferentes enfrentados | 12 |
+| Média das avaliações | 94% |
+| Postmortems finalizados | 13 |
 
 ## Como trabalho
 
@@ -58,6 +59,7 @@ flowchart LR
 - [2026-12-23-relatorios-sem-conseguir-falar-com-o-banco-inc-11](postmortems/2026-12-23-relatorios-sem-conseguir-falar-com-o-banco-inc-11.md): relatorios sem conseguir falar com o banco
 - [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
 - [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-10](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-10.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
+- [2026-12-23-oom-killer-matou-processo-no-app-legado-inc-14](postmortems/2026-12-23-oom-killer-matou-processo-no-app-legado-inc-14.md): OOM killer matou processo no app-legado
 - [2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8](postmortems/2026-12-23-mais-de-20-das-respostas-do-relatorios-com-5xx-inc-8.md): Mais de 20% das respostas do relatorios com 5xx
 - [2026-12-23-certificado-tls-do-app-legado-vencido-inc-13](postmortems/2026-12-23-certificado-tls-do-app-legado-vencido-inc-13.md): Certificado TLS do app-legado vencido
 - [2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4](postmortems/2026-12-22-postgres-do-servico-de-notificacoes-fora-do-ar-inc-4.md): Postgres do serviço de notificações fora do ar
@@ -69,6 +71,8 @@ flowchart LR
 
 ## Mudanças
 
+- [2026-12-23-8](mudancas/2026-12-23-8.md): Mudança #8: alertmanager (aplicar)
+- [2026-12-23-7](mudancas/2026-12-23-7.md): Mudança #7: prometheus (aplicar)
 - [2026-12-23-6](mudancas/2026-12-23-6.md): Mudança #6: alertmanager (aplicar)
 - [2026-12-23-5](mudancas/2026-12-23-5.md): Mudança #5: prometheus (aplicar)
 - [2026-12-21-4](mudancas/2026-12-21-4.md): Mudança #4: gateway (reverter)
