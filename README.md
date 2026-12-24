@@ -39,12 +39,12 @@ flowchart LR
 
 | Métrica | Valor |
 |---|---|
-| Incidentes resolvidos | 20 (SEV1: 4, SEV2: 14, SEV3: 2) |
+| Incidentes resolvidos | 21 (SEV1: 5, SEV2: 14, SEV3: 2) |
 | MTTA médio | 0 min 15 s |
-| MTTR médio | 75 min 02 s |
-| Cenários diferentes enfrentados | 17 |
+| MTTR médio | 71 min 36 s |
+| Cenários diferentes enfrentados | 18 |
 | Média das avaliações | 96% |
-| Postmortems finalizados | 19 |
+| Postmortems finalizados | 20 |
 
 ## Como trabalho
 
@@ -55,6 +55,7 @@ flowchart LR
 
 ## Postmortems
 
+- [2026-12-24-postgres-do-servico-de-notificacoes-fora-do-ar-inc-21](postmortems/2026-12-24-postgres-do-servico-de-notificacoes-fora-do-ar-inc-21.md): Postgres do serviço de notificações fora do ar
 - [2026-12-24-mais-da-metade-das-notificacoes-sumiu-do-banco-inc-20](postmortems/2026-12-24-mais-da-metade-das-notificacoes-sumiu-do-banco-inc-20.md): Mais da metade das notificações sumiu do banco
 - [2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7](postmortems/2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7.md): /var/log/relatorios cheio no app-legado
 - [2026-12-23-relatorios-sem-conseguir-falar-com-o-banco-inc-11](postmortems/2026-12-23-relatorios-sem-conseguir-falar-com-o-banco-inc-11.md): relatorios sem conseguir falar com o banco
