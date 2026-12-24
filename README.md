@@ -39,12 +39,12 @@ flowchart LR
 
 | Métrica | Valor |
 |---|---|
-| Incidentes resolvidos | 19 (SEV1: 3, SEV2: 14, SEV3: 2) |
-| MTTA médio | 0 min 14 s |
-| MTTR médio | 78 min 52 s |
-| Cenários diferentes enfrentados | 16 |
-| Média das avaliações | 95% |
-| Postmortems finalizados | 18 |
+| Incidentes resolvidos | 20 (SEV1: 4, SEV2: 14, SEV3: 2) |
+| MTTA médio | 0 min 15 s |
+| MTTR médio | 75 min 02 s |
+| Cenários diferentes enfrentados | 17 |
+| Média das avaliações | 96% |
+| Postmortems finalizados | 19 |
 
 ## Como trabalho
 
@@ -55,6 +55,7 @@ flowchart LR
 
 ## Postmortems
 
+- [2026-12-24-mais-da-metade-das-notificacoes-sumiu-do-banco-inc-20](postmortems/2026-12-24-mais-da-metade-das-notificacoes-sumiu-do-banco-inc-20.md): Mais da metade das notificações sumiu do banco
 - [2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7](postmortems/2026-12-23-var-log-relatorios-cheio-no-app-legado-inc-7.md): /var/log/relatorios cheio no app-legado
 - [2026-12-23-relatorios-sem-conseguir-falar-com-o-banco-inc-11](postmortems/2026-12-23-relatorios-sem-conseguir-falar-com-o-banco-inc-11.md): relatorios sem conseguir falar com o banco
 - [2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9](postmortems/2026-12-23-relatorios-nao-responde-health-pelo-https-ou-coleta-de-metri-inc-9.md): relatorios não responde (health pelo HTTPS ou coleta de métricas)
@@ -76,6 +77,8 @@ flowchart LR
 
 ## Mudanças
 
+- [2026-12-24-9](mudancas/2026-12-24-9.md): Mudança #9: prometheus (aplicar)
+- [2026-12-24-10](mudancas/2026-12-24-10.md): Mudança #10: alertmanager (aplicar)
 - [2026-12-23-8](mudancas/2026-12-23-8.md): Mudança #8: alertmanager (aplicar)
 - [2026-12-23-7](mudancas/2026-12-23-7.md): Mudança #7: prometheus (aplicar)
 - [2026-12-23-6](mudancas/2026-12-23-6.md): Mudança #6: alertmanager (aplicar)
@@ -84,3 +87,7 @@ flowchart LR
 - [2026-12-21-3](mudancas/2026-12-21-3.md): Mudança #3: gateway (deploy)
 - [2026-12-21-2](mudancas/2026-12-21-2.md): Mudança #2: gateway (aplicar)
 - [2026-12-21-1](mudancas/2026-12-21-1.md): Mudança #1: gateway (aplicar)
+
+## Ensaios de DR
+
+- (nenhum ainda)
