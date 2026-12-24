@@ -92,4 +92,4 @@ flowchart LR
 
 ## Ensaios de DR
 
-- (nenhum ainda)
+- [2026-12-24-1](ensaios-dr/2026-12-24-1.md): Ensaio de DR #1 — aprovado
